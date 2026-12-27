@@ -38,5 +38,5 @@ pip install -r requirements.txt
 ```
 ```
 3. Streamlit simulatorunu baslatmak icin:
-   streamlit run app.py
+     python -m streamlit run app.py
 ```
