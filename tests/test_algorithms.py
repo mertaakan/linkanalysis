@@ -64,7 +64,7 @@ def test_hits_unit_norm_and_networkx():
     assert np.isclose(np.linalg.norm(hits.hubs, ord=2), 1.0, atol=1e-6)
     assert np.isclose(np.linalg.norm(hits.authorities, ord=2), 1.0, atol=1e-6)
 
-    nx_h, nx_a = nx.hits(g.to_networkx(), tol=1e-10, normalized=True)
+    nx_h, nx_a = nx.hits(g.to_networkx(), max_iter=1000, tol=1e-10, normalized=True)
     nx_h_vec = np.array([nx_h[i] for i in range(g.n)])
     nx_a_vec = np.array([nx_a[i] for i in range(g.n)])
 
