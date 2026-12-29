@@ -2,6 +2,11 @@
 
 Yonlu web graflari uzerinde **PageRank** ve **HITS** (Hub ve Authority) algoritmalarinin sifirdan (`NumPy` ile) uygulanmasi, sonumleme faktoru (alpha), Spider Trap ve Dead End senaryolarinin deneysel analizi, birim testleri ve interaktif **Streamlit** simulator arayuzunu iceren calismadir.
 
+
+## Proje Bilgileri
+- **Hazırlayan:** Mert Akan – 23YOBİ1009
+- **Gereksinimler:** Python 3.10+ (Harici sistem bağımlılığı veya `.env` dosyası gerektirmez.)
+
 ## Proje Yapisi
 ```
 linkanalysis/
